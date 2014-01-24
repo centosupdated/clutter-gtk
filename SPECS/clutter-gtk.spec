@@ -2,7 +2,7 @@
 
 Name:           clutter-gtk
 Version:        1.4.4
-Release:        3%{?dist}
+Release:        5%{?dist}
 Summary:        A basic GTK clutter widget
 
 Group:          Development/Languages
@@ -64,6 +64,12 @@ find %{buildroot} -name '*.la' -exec rm -f {} ';'
 %{_datadir}/gtk-doc/html/clutter-gtk-1.0
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.4.4-5
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4.4-4
+- Mass rebuild 2013-12-27
+
 * Wed Aug 14 2013 Benjamin Otte <otte@redhat.com> - 1.4.4-3
 - Fix source URL again
 
