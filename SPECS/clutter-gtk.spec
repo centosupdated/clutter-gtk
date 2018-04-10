@@ -4,11 +4,10 @@
 %global         api_ver 1.0
 
 Name:           clutter-gtk
-Version:        1.8.2
+Version:        1.8.4
 Release:        1%{?dist}
 Summary:        A basic GTK clutter widget
 
-Group:          Development/Languages
 License:        LGPLv2+
 URL:            http://www.clutter-project.org
 Source0:        http://download.gnome.org/sources/clutter-gtk/1.8/clutter-gtk-%{version}.tar.xz
@@ -27,7 +26,6 @@ GTK+ widgets inside the stage.
 
 %package devel
 Summary:        Clutter-gtk development environment
-Group:          Development/Libraries
 Requires:       %{name}%{?_isa} = %{version}-%{release}
 
 %description devel
@@ -73,6 +71,11 @@ make check %{?_smp_mflags} V=1
 %{_datadir}/gtk-doc/html/clutter-gtk-1.0
 
 %changelog
+* Wed Aug 09 2017 Kalev Lember <klember@redhat.com> - 1.8.4-1
+- Update to 1.8.4
+- Enable wayland support
+- Resolves: #1488580
+
 * Wed Oct 19 2016 Kalev Lember <klember@redhat.com> - 1.8.2-1
 - Update to 1.8.2
 - Resolves: #1386834
